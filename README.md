@@ -1,3 +1,11 @@
+<p>
+  <a href="#english"><kbd>&nbsp;English&nbsp;</kbd></a>
+  &nbsp;
+  <a href="#zhong-wen"><kbd>&nbsp;中文&nbsp;</kbd></a>
+</p>
+
+<a id="english"></a>
+
 # Awesome Cursor Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of awesome [skills](https://docs.cursor.com/agent/skills) for [Cursor](https://cursor.com), the AI code editor.
@@ -237,3 +245,19 @@ If you know of a great Cursor skill that isn't listed here, please open a PR. In
 - A link to the skill or repository
 - A brief description of what it does
 - Which category it belongs to
+
+---
+
+<a id="zhong-wen"></a>
+
+# 中文
+
+<p>
+  <a href="#english"><kbd>&nbsp;English&nbsp;</kbd></a>
+  &nbsp;
+  <a href="#zhong-wen"><kbd>&nbsp;中文&nbsp;</kbd></a>
+</p>
+
+这是 [spencerpauly/awesome-cursor-skills](https://github.com/spencerpauly/awesome-cursor-skills) 的 **fork**，不是我从零写的系统。
+
+正文精选列表保持英文。点 [English](#english) 回到列表。我自己写的 Agent 工作流在 [cursor-plan-build-judge](https://github.com/joker01-01/cursor-plan-build-judge)。
